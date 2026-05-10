@@ -1,0 +1,1 @@
+Authentication and Permission in Function Based Views (FBV) in Django are used to control user login access and restrict unauthorized users from accessing specific pages or performing certain actions. It helps secure the application by allowing only authenticated users or admins to access protected functionalities.
